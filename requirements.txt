@@ -1,0 +1,9 @@
+# Core dependencies for cell_segmentation and cell_resize pipelines
+numpy>=1.22.0
+scipy>=1.8.0
+tifffile>=2022.5.4
+h5py>=3.6.0
+matplotlib>=3.5.0
+
+# Optional: Interactive 3D visual quality assurance with Napari
+napari[all]>=0.4.16

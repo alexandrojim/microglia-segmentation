@@ -1,0 +1,62 @@
+# ==============================================================================
+# .gitignore for cell_segmentation
+# ==============================================================================
+
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+*.conda
+
+# Slurm & Execution Logs
+*.out
+*.err
+*.log
+slurm-*.out
+slurm-*.err
+logs/
+logs_*/
+
+# Run configs & Manifests
+manifests/
+manifests_*/
+*.env
+!*.env.example
+
+# Validation & Intermediate Run Outputs
+validation_napari/
+validation_individual_cells/
+
+# Microscopy & Large Bioimage Files
+*.ims
+*.tif
+*.tiff
+*.btf
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# Output folders
+*_cropped_cells/
+*_padded/
+cell_shapes/
+
+# OS & Editor clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.gemini/

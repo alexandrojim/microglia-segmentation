@@ -1,0 +1,57 @@
+# ==============================================================================
+# .gitignore for cell_resize
+# ==============================================================================
+
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+*.conda
+
+# Slurm & Execution Logs
+*.out
+*.err
+*.log
+slurm-*.out
+slurm-*.err
+log/
+logs/
+
+# Run Folders & Artifacts
+cell_bbox_runs/
+partials/
+*.manifest.txt
+cell_tiff_manifest.txt
+*.env
+!*.env.example
+
+# Microscopy & Large Bioimage Files
+*.ims
+*.tif
+*.tiff
+*.btf
+*.npy
+*.npz
+
+# Output folders
+*_resized/
+cell_shapes/
+
+# OS & Editor clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.gemini/
